@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ABC College Admission 2026</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 20px auto;
+            max-width: 700px;
+        }
+
+        header, footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+        }
+
+        th {
+            background-color: lightgray;
+        }
+
+        fieldset {
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>ABC College Admission 2026</h1>
+    </header>
+
+    <main>
+
+        <h2>Courses and Fees</h2>
+
+        <table>
+            <caption>Available Courses</caption>
+
+            <tr>
+                <th>Course</th>
+                <th>Seats</th>
+                <th>Fees</th>
+            </tr>
+
+            <tr>
+                <td>B.Tech CSE</td>
+                <td>120</td>
+                <td>₹90,000</td>
+            </tr>
+
+            <tr>
+                <td>BCA</td>
+                <td>60</td>
+                <td>₹45,000</td>
+            </tr>
+        </table>
+
+        <br>
+
+        <form action="submit.php" method="post">
+
+            <fieldset>
+                <legend>Application Form</legend>
+
+                <label>Name:</label>
+                <br>
+                <input type="text" name="name" required>
+                <br><br>
+
+                <label>Email:</label>
+                <br>
+                <input type="email" name="email" required>
+                <br><br>
+
+                <label>Course:</label>
+                <br>
+
+                <select name="course">
+                    <option>B.Tech CSE</option>
+                    <option>BCA</option>
+                </select>
+
+                <br><br>
+
+                <label>Statement:</label>
+                <br>
+
+                <textarea name="statement"
+                          rows="4" cols="35"></textarea>
+
+                <br><br>
+
+                <button type="submit">Apply</button>
+
+            </fieldset>
+
+        </form>
+
+    </main>
+
+    <br>
+
+    <footer>
+        &copy; 2026 ABC College
+    </footer>
+
+</body>
+</html>
